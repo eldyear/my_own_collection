@@ -1,0 +1,23 @@
+namespace: my_own_namespace
+name: yandex_cloud_elk
+version: 1.0.0
+readme: README.md
+authors:
+  - Eldiyar Akmatov (@eldyear)
+description: Ansible collection with custom file creation module my_own_module and role my_own_role.
+license:
+  - GPL-3.0-or-later
+license_file: null
+tags:
+  - netology
+  - custom_module
+  - file
+dependencies: {}
+repository: https://github.com/eldyear/my_own_collection
+documentation: https://github.com/eldyear/my_own_collection/blob/main/README.md
+homepage: https://github.com/eldyear/my_own_collection
+issues: https://github.com/eldyear/my_own_collection/issues
+build_ignore:
+  - "*.tar.gz"
+  - .git
+  - .gitignore

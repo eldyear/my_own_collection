@@ -1,0 +1,3 @@
+---
+my_own_module_path: "/tmp/default_role_file.txt"
+my_own_module_content: "Default content from role\n"
